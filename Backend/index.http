@@ -1,0 +1,2 @@
+post http://localhost:3004/users/
+Content-Type: "application/json"
